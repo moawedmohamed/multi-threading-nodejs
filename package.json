@@ -1,0 +1,18 @@
+{
+  "name": "node-worker-threads",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "tsc && nodemon dist/index-optimiztor.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.17.0",
+  "dependencies": {
+    "@types/express": "^5.0.4",
+    "@types/node": "^24.9.1",
+    "express": "^5.1.0"
+  }
+}
